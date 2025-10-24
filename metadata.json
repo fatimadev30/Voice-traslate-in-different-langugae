@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Voice Translator",
+  "description": "A smart multilingual voice translator assistant that listens, detects language, translates to a selected language, and provides audio playback of the translation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
